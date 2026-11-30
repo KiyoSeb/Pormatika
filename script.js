@@ -1,5 +1,5 @@
 // Top Selling: list the product ids (from products.js) to show on the homepage
-const TOP_SELLING = ["vertical-striped-shirt", "matikas-graphic-tee", "loose-fit-denim-shorts", "faded-black-jeans"];
+const TOP_SELLING = ["vertical-striped-shirt", "purr-matika", "loose-fit-denim-shorts", "faded-black-jeans"];
 const reviews = [
   {name:"Sarah M.", rating:5, text:"Ang ganda ng quality! Malambot yung tela at sakto yung fit. Nag-order ulit ako ng dalawa pang shirts."},
   {name:"Alex K.", rating:5, text:"Hirap akong maghanap ng damit na bagay sa style ko until I found PormaTika. Swak sa lahat ng lakad, from office to gimik."},

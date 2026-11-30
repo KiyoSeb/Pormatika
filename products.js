@@ -11,12 +11,12 @@ const PRODUCTS = [
     details: ["100% cotton", "Regular fit", "Button-down front, chest pocket", "Machine wash cold"]
   },
   {
-    id: "matikas-graphic-tee", name: "Matikas Graphic Tee", category: "T-shirts",
-    img: "p-graphic", rating: 4.0, reviews: 86, price: 549,
-    colors: [{name: "Burnt Orange", hex: "#c8562a", img: "p-graphic"}, {name: "Navy", hex: "#2c3e66", img: "p-graphic-navy"}],
+    id: "purr-matika", name: "Purr-Matika", category: "T-shirts",
+    img: "p-purr-black", rating: 5.0, reviews: 5, price: 549,
+    colors: [{name: "Black", hex: "#1c1c1c", img: "p-purr-black"}, {name: "Cream White", hex: "#e8dfcf", img: "p-purr-cream"}, {name: "Charcoal Grey", hex: "#4a4a4a", img: "p-purr-charcoal"}],
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    desc: "Heavyweight tee with a bold PormaTika graphic print. Made to keep its shape after many washes.",
-    details: ["100% cotton, 240 gsm", "Oversized fit", "Screen-printed graphic", "Wash inside out"]
+    desc: "Meet Freya, Kharl's black-and-white cat and PormaTika's unofficial mascot. The back is a full collage of Freya with chrome PORMATIKA lettering and purple sparkles, while the front keeps it clean with a small Freya silhouette under our sparkle logo.",
+    details: ["Oversized fit", "Washed, vintage-look finish", "Front: small Freya chest print · Back: full Freya collage", "Wash inside out, cold"]
   },
   {
     id: "loose-fit-denim-shorts", name: "Loose Fit Denim Shorts", category: "Shorts",
