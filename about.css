@@ -12,6 +12,12 @@ footer{padding-top:64px}
 .a-hero h1{font-size:clamp(36px,6vw,64px);max-width:14ch}
 .lead{margin:0;font-size:clamp(17px,1.6vw,20px);color:#3d3d3d;max-width:60ch}
 
+.a-pillars{display:grid;gap:16px;padding-top:clamp(40px,6vw,64px)}
+.pillar{border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:12px;align-content:start}
+.pillar p:last-child{margin:0;font-size:clamp(17px,1.5vw,19px);line-height:1.45}
+@media (min-width:800px){.a-pillars{grid-template-columns:repeat(3,1fr);gap:20px}}
+.team-intro{margin:-16px 0 28px;color:var(--muted);max-width:65ch}
+.goal-logo{width:72px;filter:invert(1)}
 .a-team{padding-block:clamp(48px,7vw,72px)}
 .a-team h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:32px}
 .team{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
