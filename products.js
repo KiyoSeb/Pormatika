@@ -1,14 +1,15 @@
 // PormaTika product list — shared by every page.
 // To add a product, copy one block and change the values.
-// Each color has its own photo ("img"), shown when the customer picks that color. "id" must be unique (used in product.html?id=...).
+// Each color has its own photo ("img"), shown when the customer picks that color.
+// The Products page filters (categories, price range, sizes) are built from this list automatically. "id" must be unique (used in product.html?id=...).
 const PRODUCTS = [
   {
-    id: "vertical-striped-shirt", name: "Vertical Striped Shirt", category: "Shirts",
-    img: "p-striped", rating: 5.0, reviews: 128, price: 990, was: 1190,
-    colors: [{name: "Olive", hex: "#5b6b4a", img: "p-striped"}, {name: "Navy", hex: "#2f3a56", img: "p-striped-navy"}, {name: "Maroon", hex: "#6e2a33", img: "p-striped-maroon"}],
-    sizes: ["S", "M", "L", "XL"],
-    desc: "A relaxed long-sleeve shirt with fine vertical stripes. Light enough for Manila heat, neat enough for the office.",
-    details: ["100% cotton", "Regular fit", "Button-down front, chest pocket", "Machine wash cold"]
+    id: "stellar-identity-tee", name: "Stellar Identity Tee", category: "T-shirts",
+    img: "p-stellar-black", rating: 4.8, reviews: 6, price: 699,
+    colors: [{name: "Midnight Black", hex: "#111111", img: "p-stellar-black"}, {name: "Washed Charcoal", hex: "#3d3d3d", img: "p-stellar-charcoal"}],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    desc: "Introducing the PORMATIKA Stellar Identity Tee, a statement piece inspired by the beauty of the stars and the confidence of individuality. Featuring our signature celestial emblem, bold repeated typography, and a striking back graphic, this oversized tee combines modern streetwear aesthetics with a clean monochrome identity. Designed for everyday comfort and effortless style, it represents confidence, originality, and a style that never fades.",
+    details: ["Oversized fit", "Front: celestial emblem chest print", "Back: repeated PORMATIKA typography with tagline", "Wash inside out, cold"]
   },
   {
     id: "purr-matika", name: "Purr-Matika", category: "T-shirts",
