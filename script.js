@@ -1,11 +1,11 @@
 // Top Selling: list the product ids (from products.js) to show on the homepage
-const TOP_SELLING = ["stellar-identity-tee", "purr-matika", "loose-fit-denim-shorts", "faded-black-jeans"];
+const TOP_SELLING = ["stellar-identity-tee", "purr-matika", "langit-tee", "tamis-tee"];
 const reviews = [
   {name:"Sarah M.", rating:5, text:"Ang ganda ng quality! Malambot yung tela at sakto yung fit. Nag-order ulit ako ng dalawa pang shirts."},
   {name:"Alex K.", rating:5, text:"Hirap akong maghanap ng damit na bagay sa style ko until I found PormaTika. Swak sa lahat ng lakad, from office to gimik."},
   {name:"James L.", rating:5, text:"Fast delivery, maayos yung packaging, at exactly like the photos. Solid din yung COD option."},
-  {name:"Mooen R.", rating:4, text:"Love the denim. Medyo mahaba sa akin pero okay lang, may size guide naman. Babalik ako for the next drop."},
-  {name:"Bea T.", rating:5, text:"Sobrang dami ng compliments nung sinuot ko yung striped shirt. Matikas talaga!"}
+  {name:"Mooen R.", rating:4, text:"Love the print quality. Oversized talaga kaya check the size guide muna. Babalik ako for the next drop."},
+  {name:"Bea T.", rating:5, text:"Sobrang dami ng compliments nung sinuot ko yung tee. Matikas talaga!"}
 ];
 document.getElementById("row-top").innerHTML = TOP_SELLING.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean).map(productCard).join("");
 const check = '<svg viewBox="0 0 24 24" aria-label="Verified buyer"><circle cx="12" cy="12" r="10" fill="#01AB31"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2"/></svg>';

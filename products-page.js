@@ -12,7 +12,7 @@ document.addEventListener("click", e => {
 });
 $("burger").onclick = () => { $("mmenu").hidden = !$("mmenu").hidden; $("burger").setAttribute("aria-expanded", String(!$("mmenu").hidden)); };
 
-// ----- Filter state (category and search can come from the address, e.g. products.html?category=Jeans or ?q=shirt)
+// ----- Filter state (category and search can come from the address, e.g. products.html?category=T-shirts or ?q=shirt)
 const params = new URLSearchParams(location.search);
 const maxPrice = Math.ceil(Math.max(...PRODUCTS.map(p => p.price)) / 50) * 50;
 const state = {
@@ -32,7 +32,12 @@ $("f-cats").innerHTML = cats.map(c => {
 }).join("");
 
 // Price slider
-$("f-price").max = maxPrice; $("f-price").value = maxPrice;
+const minPrice = Math.floor(Math.min(...PRODUCTS.map(p => p.price)) / 50) * 50;
+$("f-price").min = minPrice; $("f-price").max = maxPrice; $("f-price").value = maxPrice;
+
+// Hide filters that would do nothing with the current products
+if (cats.length <= 2) $("f-cats").closest(".f-group").hidden = true;          // only one category
+if (!PRODUCTS.some(p => p.was)) $("f-sale").closest(".f-group").hidden = true; // nothing on sale
 $("price-out").textContent = peso(maxPrice);
 
 // Size chips: tops first, then waist sizes
