@@ -20,53 +20,45 @@ const PRODUCTS = [
     details: ["Oversized fit", "Washed, vintage-look finish", "Front: small Freya chest print · Back: full Freya collage", "Wash inside out, cold"]
   },
   {
-    id: "loose-fit-denim-shorts", name: "Loose Fit Denim Shorts", category: "Shorts",
-    img: "p-shorts", rating: 3.0, reviews: 41, price: 750,
-    colors: [{name: "Light Wash", hex: "#7f9cc0", img: "p-shorts"}, {name: "Dark Wash", hex: "#33486b", img: "p-shorts-dark"}],
-    sizes: ["28", "30", "32", "34", "36"],
-    desc: "Easy, loose denim shorts for weekend lakad. Slightly faded wash with a raw hem.",
-    details: ["98% cotton, 2% elastane", "Loose fit, above the knee", "5 pockets", "Machine wash cold"]
+    id: "langit-tee", name: "Langit Tee", category: "T-shirts",
+    img: "p-langit-black", rating: 4.8, reviews: 6, price: 549,
+    colors: [{name: "Black", hex: "#1c1c1c", img: "p-langit-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-langit-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-langit-cream"}],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    desc: "Langit means sky, and Adrian's upward gaze says it all. This black-and-white portrait of Adrian is framed by thorny chrome lines and small sparkles, with PORMATIKA lettering underneath. A quiet, confident statement piece.",
+    details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Adrian with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "faded-black-jeans", name: "Faded Black Jeans", category: "Jeans",
-    img: "p-jeans-black", rating: 4.5, reviews: 102, price: 1350,
-    colors: [{name: "Faded Black", hex: "#2a2a2a", img: "p-jeans-black"}],
-    sizes: ["28", "30", "32", "34", "36"],
-    desc: "Straight-leg jeans in a soft faded black. Pairs with almost everything in your closet.",
-    details: ["99% cotton, 1% elastane", "Straight fit", "Zip fly", "Wash inside out, cold"]
+    id: "kalmado-tee", name: "Kalmado Tee", category: "T-shirts",
+    img: "p-kalmado-black", rating: 4.7, reviews: 6, price: 549,
+    colors: [{name: "Black", hex: "#1c1c1c", img: "p-kalmado-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-kalmado-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-kalmado-cream"}],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    desc: "Kalmado means calm. Jay Ian, relaxed and glancing off to the side, is printed in monochrome above the chrome PORMATIKA lettering. For days when your style does the talking.",
+    details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Jay Ian with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "porma-tee-tape-details", name: "Porma Tee with Tape Details", category: "T-shirts",
-    img: "p-tee-black", rating: 4.5, reviews: 64, price: 599,
-    colors: [{name: "Black", hex: "#1c1c1c", img: "p-tee-black"}, {name: "Gray", hex: "#8a8a8a", img: "p-tee-gray"}],
-    sizes: ["XS", "S", "M", "L", "XL"],
-    desc: "Classic black tee with tape trim on the sleeves and a small chest logo.",
-    details: ["100% cotton", "Regular fit", "Tape detail on sleeves", "Machine wash cold"]
+    id: "usok-tee", name: "Usok Tee", category: "T-shirts",
+    img: "p-usok-black", rating: 4.8, reviews: 6, price: 549,
+    colors: [{name: "Black", hex: "#1c1c1c", img: "p-usok-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-usok-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-usok-cream"}],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    desc: "Usok means smoke. Jeniemay's portrait is wrapped in curling smoke and sparkles for a moody, dreamy look, with sharp chrome PORMATIKA lettering below.",
+    details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Jeniemay with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "skinny-fit-jeans", name: "Skinny Fit Jeans", category: "Jeans",
-    img: "p-jeans-skinny", rating: 3.5, reviews: 37, price: 1290, was: 1490,
-    colors: [{name: "Blue", hex: "#3d5f8f", img: "p-jeans-skinny"}, {name: "Black", hex: "#2a2a2e", img: "p-jeans-skinny-black"}],
-    sizes: ["28", "30", "32", "34"],
-    desc: "Slim, stretchy jeans in a classic mid-blue wash.",
-    details: ["97% cotton, 3% elastane", "Skinny fit", "5 pockets", "Machine wash cold"]
+    id: "tamis-tee", name: "Tamis Tee", category: "T-shirts",
+    img: "p-tamis-black", rating: 4.8, reviews: 6, price: 549,
+    colors: [{name: "Black", hex: "#1c1c1c", img: "p-tamis-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-tamis-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-tamis-cream"}],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    desc: "Tamis means sweet. Princess, with a soft smile and tilted head, is surrounded by cracks of light and star sparkles above the PORMATIKA lettering. Soft face, bold shirt.",
+    details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Princess with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "checkered-polo", name: "Checkered Polo", category: "Shirts",
-    img: "p-checkered", rating: 4.5, reviews: 58, price: 899,
-    colors: [{name: "Red Check", hex: "#7a2a35", img: "p-checkered"}, {name: "Blue Check", hex: "#2f4a7a", img: "p-checkered-blue"}],
-    sizes: ["S", "M", "L", "XL"],
-    desc: "Flannel-style checkered shirt. Wear it buttoned or open over a tee.",
-    details: ["100% cotton flannel", "Regular fit", "Two chest pockets", "Machine wash cold"]
+    id: "tingin-tee", name: "Tingin Tee", category: "T-shirts",
+    img: "p-tingin-black", rating: 4.5, reviews: 6, price: 549,
+    colors: [{name: "Black", hex: "#1c1c1c", img: "p-tingin-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-tingin-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-tingin-cream"}],
+    sizes: ["XS", "S", "M", "L", "XL", "2XL"],
+    desc: "Tingin means look. Ri's straight-to-camera gaze is printed on a washed-look tee with PORMATIKA lettering underneath. Simple, direct and hard to ignore.",
+    details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Ri with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
-  {
-    id: "sleeve-striped-raglan", name: "Sleeve Striped Raglan", category: "T-shirts",
-    img: "p-raglan", rating: 4.5, reviews: 45, price: 650, was: 799,
-    colors: [{name: "Orange", hex: "#e2581f", img: "p-raglan"}, {name: "Green", hex: "#2f7a4a", img: "p-raglan-green"}],
-    sizes: ["S", "M", "L", "XL"],
-    desc: "Sporty raglan tee with contrast black sleeves and thin stripes.",
-    details: ["Cotton-poly blend", "Regular fit", "Raglan sleeves", "Machine wash cold"]
-  }
 ];
 
 // ---------- Helpers shared by every page ----------
