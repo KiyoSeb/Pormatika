@@ -18,7 +18,7 @@ const REVIEWS = [
   {name: "Jerome F.", product: "langit-tee", size: "XL", rating: 4, date: "2026-11-18", text: "Solid yung quality. Sana may long sleeve version din!"},
   {name: "Kristine L.", product: "langit-tee", size: "S", rating: 5, date: "2026-11-12", text: "Nagulat ako sa kapal ng tela. Sulit na sulit sa ₱549."},
   {name: "Miguel S.", product: "langit-tee", size: "L", rating: 5, date: "2026-11-06", text: "Lagi akong tinatanong ng friends kung saan ko nabili. Matikas talaga yung design."},
-  {name: "Paolo G.", product: "kalmado-tee", size: "M", rating: 5, date: "2026-12-02", text: "Ang chill ng design, bagay na bagay sa pangalan. Grey yung kinuha ko at ang ganda ng wash."},
+  {name: "Paolo G.", product: "kalmado-tee", size: "M", rating: 5, date: "2026-12-02", text: "Ang chill ng design at ang ganda ng print. Grey yung kinuha ko at ang ganda ng wash."},
   {name: "Joanna P.", product: "kalmado-tee", size: "L", rating: 4, date: "2026-11-26", text: "Okay na okay yung fit. Medyo matagal lang dumating sa probinsya pero maayos ang packaging."},
   {name: "Renz B.", product: "kalmado-tee", size: "XL", rating: 5, date: "2026-11-20", text: "Top ang print quality. Hindi nagbabalat kahit ilang beses ko nang nilabhan."},
   {name: "Angela C.", product: "kalmado-tee", size: "S", rating: 5, date: "2026-11-15", text: "Binili ko para sa kuya ko, ayaw na niyang hubarin. Cream White yung pinili namin."},

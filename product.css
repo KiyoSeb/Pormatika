@@ -64,3 +64,6 @@ footer{padding-top:64px}
   .rev-grid{grid-template-columns:1fr 1fr}
 }
 [hidden]{display:none!important}
+
+/* Keep product names exactly as written (e.g. adRIZZian tee) */
+.pdp-info h1{text-transform:none;letter-spacing:0}

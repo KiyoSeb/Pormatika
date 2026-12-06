@@ -20,43 +20,43 @@ const PRODUCTS = [
     details: ["Oversized fit", "Washed, vintage-look finish", "Front: small Freya chest print · Back: full Freya collage", "Wash inside out, cold"]
   },
   {
-    id: "langit-tee", name: "Langit Tee", category: "T-shirts",
+    id: "langit-tee", name: "adRIZZian tee", category: "T-shirts",
     img: "p-langit-black", rating: 4.8, reviews: 6, price: 549,
     colors: [{name: "Black", hex: "#1c1c1c", img: "p-langit-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-langit-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-langit-cream"}],
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    desc: "Langit means sky, and Adrian's upward gaze says it all. This black-and-white portrait of Adrian is framed by thorny chrome lines and small sparkles, with PORMATIKA lettering underneath. A quiet, confident statement piece.",
+    desc: "Adrian's upward gaze, printed in black and white and framed by thorny chrome lines and small sparkles, with PORMATIKA lettering underneath. A quiet, confident statement piece.",
     details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Adrian with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "kalmado-tee", name: "Kalmado Tee", category: "T-shirts",
+    id: "kalmado-tee", name: "jay ian'T PLAY tee", category: "T-shirts",
     img: "p-kalmado-black", rating: 4.7, reviews: 6, price: 549,
     colors: [{name: "Black", hex: "#1c1c1c", img: "p-kalmado-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-kalmado-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-kalmado-cream"}],
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    desc: "Kalmado means calm. Jay Ian, relaxed and glancing off to the side, is printed in monochrome above the chrome PORMATIKA lettering. For days when your style does the talking.",
+    desc: "Jay Ian, relaxed and glancing off to the side, printed in monochrome above the chrome PORMATIKA lettering. For days when your style does the talking.",
     details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Jay Ian with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "usok-tee", name: "Usok Tee", category: "T-shirts",
+    id: "usok-tee", name: "jeniemayZING tee", category: "T-shirts",
     img: "p-usok-black", rating: 4.8, reviews: 6, price: 549,
     colors: [{name: "Black", hex: "#1c1c1c", img: "p-usok-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-usok-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-usok-cream"}],
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    desc: "Usok means smoke. Jeniemay's portrait is wrapped in curling smoke and sparkles for a moody, dreamy look, with sharp chrome PORMATIKA lettering below.",
+    desc: "Jeniemay's portrait wrapped in curling smoke and sparkles for a moody, dreamy look, with sharp chrome PORMATIKA lettering below.",
     details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Jeniemay with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "tamis-tee", name: "Tamis Tee", category: "T-shirts",
+    id: "tamis-tee", name: "prinSHEESH tee", category: "T-shirts",
     img: "p-tamis-black", rating: 4.8, reviews: 6, price: 549,
     colors: [{name: "Black", hex: "#1c1c1c", img: "p-tamis-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-tamis-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-tamis-cream"}],
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    desc: "Tamis means sweet. Princess, with a soft smile and tilted head, is surrounded by cracks of light and star sparkles above the PORMATIKA lettering. Soft face, bold shirt.",
+    desc: "Princess, with a soft smile and tilted head, surrounded by cracks of light and star sparkles above the PORMATIKA lettering. Soft face, bold shirt.",
     details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Princess with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
   {
-    id: "tingin-tee", name: "Tingin Tee", category: "T-shirts",
+    id: "tingin-tee", name: "riCH tee", category: "T-shirts",
     img: "p-tingin-black", rating: 4.5, reviews: 6, price: 549,
     colors: [{name: "Black", hex: "#1c1c1c", img: "p-tingin-black"}, {name: "Grey", hex: "#5a5a5a", img: "p-tingin-grey"}, {name: "Cream White", hex: "#e6e3dd", img: "p-tingin-cream"}],
     sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-    desc: "Tingin means look. Ri's straight-to-camera gaze is printed on a washed-look tee with PORMATIKA lettering underneath. Simple, direct and hard to ignore.",
+    desc: "Ri's straight-to-camera gaze printed on a washed-look tee with PORMATIKA lettering underneath. Simple, direct and hard to ignore.",
     details: ["Oversized fit", "Washed, vintage-look finish", "Front print: portrait of Ri with PORMATIKA lettering", "Part of the Faces of PormaTika series", "Wash inside out, cold"]
   },
 ];
