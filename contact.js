@@ -61,19 +61,6 @@ $("channels").addEventListener("click", async e => {
   catch { toast("Press and hold the text to copy it"); }
 });
 
-// Message form (demo: nothing is sent yet)
-$("c-form").addEventListener("submit", e => {
-  e.preventDefault();
-  const name = $("m-name").value.trim(), email = $("m-email").value.trim(), msg = $("m-msg").value.trim();
-  $("m-ok").textContent = "";
-  if (!name) return $("m-err").textContent = "Enter your name.";
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return $("m-err").textContent = "Enter a valid email, like juan@email.com.";
-  if (msg.length < 5) return $("m-err").textContent = "Write a short message first.";
-  $("m-err").textContent = "";
-  $("m-ok").textContent = `Salamat, ${name.split(" ")[0]}! We got your message. (Demo only: nothing is sent yet.)`;
-  e.target.reset();
-});
-
 // Toast + shared header behaviour
 let tt;
 function toast(msg){ $("toast").textContent = msg; $("toast").classList.add("show"); clearTimeout(tt); tt = setTimeout(() => $("toast").classList.remove("show"), 2200); }

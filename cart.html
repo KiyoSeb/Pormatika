@@ -68,6 +68,7 @@
       <form class="checkout-form" id="checkout-form" hidden novalidate>
         <h3>Delivery details</h3>
         <label for="c-name">Full name<input id="c-name" autocomplete="name"></label>
+        <label for="c-email">Email<input id="c-email" type="email" inputmode="email" placeholder="you@email.com" autocomplete="email"></label>
         <label for="c-phone">Mobile number<input id="c-phone" inputmode="tel" placeholder="09XX XXX XXXX" autocomplete="tel"></label>
         <label for="c-addr">Address<textarea id="c-addr" rows="3" placeholder="House no., street, barangay, city" autocomplete="street-address"></textarea></label>
         <fieldset>
@@ -78,7 +79,7 @@
         </fieldset>
         <p class="pay-info" id="pay-info"></p>
         <p class="form-err" id="c-err" aria-live="polite"></p>
-        <button class="btn checkout" type="submit">Place Order</button>
+        <button class="btn checkout" id="place-order" type="submit">Place Order</button>
       </form>
     </aside>
   </div>
@@ -91,10 +92,33 @@
   </section>
 
   <section class="cart-done" id="cart-done" hidden>
-    <div class="done-check"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-    <h2>Salamat! Your order is placed.</h2>
-    <p id="done-text"></p>
-    <p class="demo-note">Demo only: no order is actually sent and the account numbers are not real.</p>
+    <div class="done-head">
+      <div class="done-check"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>Salamat! Your order is placed.</h2>
+      <p class="done-sub">Order number <b id="done-no"></b></p>
+      <p class="mail-status" id="mail-status" aria-live="polite"></p>
+    </div>
+    <div class="done-grid">
+      <div class="done-card">
+        <h3>Your order</h3>
+        <ul class="done-items" id="done-items"></ul>
+        <div class="done-total"><span>Total to pay</span><b id="done-total"></b></div>
+      </div>
+      <div class="done-card">
+        <h3>How to pay</h3>
+        <p class="done-pay" id="done-pay"></p>
+        <ol class="done-steps">
+          <li>Send the exact total using the details above.</li>
+          <li>Keep a screenshot of your receipt.</li>
+          <li>Send it to us with your order number.</li>
+        </ol>
+      </div>
+      <div class="done-card">
+        <h3>Delivery</h3>
+        <p id="done-deliver"></p>
+        <p class="done-muted">Delivery takes 4-7 days within the Philippines. We'll send updates by email and text.</p>
+      </div>
+    </div>
     <a class="btn" href="products.html">Continue Shopping</a>
   </section>
 </main>
@@ -120,6 +144,9 @@
 
 <div class="toast" id="toast" role="status"></div>
 
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script src="email-config.js"></script>
+<script src="email.js"></script>
 <script src="products.js"></script>
 <script src="cart.js"></script>
 </body>

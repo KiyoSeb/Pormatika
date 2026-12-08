@@ -10,7 +10,7 @@ const reviews = [
 document.getElementById("row-top").innerHTML = TOP_SELLING.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean).map(productCard).join("");
 const check = '<svg viewBox="0 0 24 24" aria-label="Verified buyer"><circle cx="12" cy="12" r="10" fill="#01AB31"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2"/></svg>';
 document.getElementById("rail").innerHTML = reviews.map(r =>
-  `<article class="review">${starsHTML(r.rating)}<div class="who">${r.name}${check}</div><p>“${r.text}”</p><span class="meta">Sample review</span></article>`).join("");
+  `<article class="review">${starsHTML(r.rating)}<div class="who">${r.name}${check}</div><p>“${r.text}”</p></article>`).join("");
 
 // Marquee: duplicate items for a seamless loop
 const mq = document.getElementById("marquee"); mq.innerHTML += mq.innerHTML;
@@ -36,11 +36,16 @@ mm.addEventListener("click", e => { if (e.target.tagName === "A"){ mm.hidden = t
 const nav = document.getElementById("nav");
 addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 10), {passive:true});
 
-// Newsletter
-document.getElementById("news-form").addEventListener("submit", e => {
+// Newsletter: sends a welcome email to the subscriber
+document.getElementById("news-form").addEventListener("submit", async e => {
   e.preventDefault();
-  const v = document.getElementById("email").value.trim(), msg = document.getElementById("news-msg");
+  const form = e.target, btn = form.querySelector("button"), msg = document.getElementById("news-msg");
+  const v = document.getElementById("email").value.trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ msg.textContent = "Enter a valid email, like juan@email.com."; return; }
-  msg.textContent = `Salamat! ${v} is on the list. (Demo only, no email is sent yet.)`;
-  e.target.reset();
+  const label = btn.textContent;
+  btn.disabled = true; btn.textContent = "Subscribing...";
+  const r = await sendEmail(window.EMAIL_CONFIG.newsletterTemplateId, { to_email: v });
+  btn.disabled = false; btn.textContent = label;
+  if (r.ok){ msg.textContent = `Salamat! A welcome email is on its way to ${v}. Check your spam folder too.`; form.reset(); }
+  else msg.textContent = "Sorry, we couldn't subscribe you: " + r.error;
 });
