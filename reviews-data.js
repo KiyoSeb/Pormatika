@@ -1,4 +1,4 @@
-// Sample customer reviews for the demo site.
+// Customer reviews.
 // product = the product "id" from products.js · date = YYYY-MM-DD
 const REVIEWS = [
   {name: "Sarah M.", product: "stellar-identity-tee", size: "M", rating: 5, date: "2026-11-24", text: "Ang ganda ng quality! Malambot yung tela at sakto yung fit. Nag-order ulit ako ng Washed Charcoal."},

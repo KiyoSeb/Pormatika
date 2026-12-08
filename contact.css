@@ -23,19 +23,10 @@ footer{padding-top:64px}
 .ch-btn.dark{background:var(--ink);color:var(--paper)}
 .ch-btn.dark:hover{background:#222}
 
-.c-form{border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,28px);display:grid;gap:14px}
-.c-form h2{margin:0 0 4px;font-size:clamp(20px,2vw,24px)}
-.c-form label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
-.c-form input,.c-form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--soft);border:1px solid transparent;border-radius:12px;padding:12px 14px;outline:none;resize:vertical}
-.c-form input:focus,.c-form textarea:focus{border-color:var(--ink)}
-.c-form .btn{justify-self:start}
-.form-err{margin:0;color:var(--sale);font-size:14px}
-.form-ok{margin:0;color:var(--ok);font-size:14px;font-weight:500}
-.form-err:empty,.form-ok:empty{display:none}
 
 .c-faq{padding-bottom:clamp(40px,6vw,64px)}
 .c-faq p{margin:0;padding:20px 24px;background:var(--soft);border-radius:var(--r);color:var(--muted)}
 .c-faq a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 @media (max-width:560px){.channel{grid-template-columns:auto 1fr}.ch-actions{grid-column:1/-1;justify-content:flex-start}}
-@media (min-width:900px){.c-body{grid-template-columns:1fr 1fr;gap:32px}}
+@media (min-width:900px){.channels{grid-template-columns:repeat(2,1fr)}}

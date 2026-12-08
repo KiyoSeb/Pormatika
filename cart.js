@@ -12,11 +12,11 @@ document.addEventListener("click", e => {
 });
 $("burger").onclick = () => { $("mmenu").hidden = !$("mmenu").hidden; $("burger").setAttribute("aria-expanded", String(!$("mmenu").hidden)); };
 
-// ----- Settings (sample values — change to PormaTika's real rules)
+// ----- Settings
 const FEE_FIRST_ITEM = 50;        // delivery fee for the first item
 const FEE_EXTRA_ITEM = 45;        // each additional item: ₱50 less 10%
 
-// Demo payment details shown at checkout — replace with real ones
+// Payment details shown at checkout and in the confirmation email
 const PAYMENT_DETAILS = {
   "Bank Transfer": "BDO Savings · Account name: PormaTika · Account no. 0012 3456 7890 (demo)",
   "GCash": "GCash name: PormaTika · Number: 0912 345 6789 (demo)",
@@ -111,21 +111,51 @@ $("to-checkout").onclick = () => {
   $("checkout-form").hidden = false;
   $("c-name").focus();
 };
-$("checkout-form").addEventListener("submit", e => {
+$("checkout-form").addEventListener("submit", async e => {
   e.preventDefault();
-  const name = $("c-name").value.trim(), phone = $("c-phone").value.replace(/\s/g, ""), addr = $("c-addr").value.trim();
+  const name = $("c-name").value.trim(), email = $("c-email").value.trim(), phone = $("c-phone").value.replace(/\s/g, ""), addr = $("c-addr").value.trim();
   const err = $("c-err");
   if (!name) return err.textContent = "Enter your full name.";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err.textContent = "Enter a valid email, like juan@email.com.";
   if (!/^(09|\+639)\d{9}$/.test(phone)) return err.textContent = "Enter a valid mobile number, like 0917 123 4567.";
   if (addr.length < 10) return err.textContent = "Enter your complete delivery address.";
   err.textContent = "";
   const pay = document.querySelector('input[name="pay"]:checked').value;
   const total = $("s-total").textContent;
   const orderNo = "PT-" + Date.now().toString().slice(-6);
+  const lines = getCart().filter(l => lineInfo(l));
+  const orders = lines.map(l => ({
+    name: lineInfo(l).p.name,
+    variant: `${l.color} / Size ${l.size}`,
+    units: l.qty,
+    price: peso(lineInfo(l).p.price * l.qty)
+  }));
+
+  const btn = $("place-order");
+  btn.disabled = true; btn.textContent = "Placing your order...";
+  const mail = await sendEmail(window.EMAIL_CONFIG.orderTemplateId, {
+    to_name: name, to_email: email, order_id: orderNo, orders,
+    subtotal: $("s-sub").textContent,
+    discount: promo ? $("s-disc").textContent + " (" + promo + ")" : "None",
+    shipping: $("s-ship").textContent,
+    order_total: total, payment_method: pay, payment_details: PAYMENT_DETAILS[pay],
+    delivery_address: addr, phone: phone,
+    order_date: new Date().toLocaleDateString("en-PH", { year: "numeric", month: "long", day: "numeric" })
+  });
+  btn.disabled = false; btn.textContent = "Place Order";
+
   saveCart([]);
   $("cart-full").hidden = true;
   $("cart-done").hidden = false;
-  $("done-text").textContent = `Order ${orderNo} for ${total}. Please send your payment via ${pay}: ${PAYMENT_DETAILS[pay]}. We'll deliver to ${addr} and send updates by email and text to ${phone}.`;
+  $("done-no").textContent = orderNo;
+  $("done-total").textContent = total;
+  $("done-items").innerHTML = orders.map(o => `<li><span>${o.name}<small>${o.variant} · Qty ${o.units}</small></span><b>${o.price}</b></li>`).join("");
+  $("done-pay").textContent = `${pay}: ${PAYMENT_DETAILS[pay]}`;
+  $("done-deliver").innerHTML = "";
+  [name, addr, phone].forEach(t => { const d = document.createElement("div"); d.textContent = t; $("done-deliver").appendChild(d); });
+  $("mail-status").textContent = mail.ok
+    ? `A confirmation email is on its way to ${email}. Check your spam folder too.`
+    : "Your order was placed, but we couldn't send the email: " + mail.error;
   scrollTo({ top: 0, behavior: "smooth" });
 });
 
